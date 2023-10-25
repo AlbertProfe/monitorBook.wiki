@@ -1,6 +1,6 @@
 Welcome to the **monitorBook** wiki!
 
-# Object project
+# project summary
 
 The project involves creating a Spring Boot application with a primary domain focused on "books" and the implementation of a user activity monitoring system through RESTful APIs. The core objective is to develop a platform for managing and tracking user interactions with book-related content.
 
