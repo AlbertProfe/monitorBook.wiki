@@ -10,13 +10,6 @@ To monitor user activity, the project will include an activity tracking system t
 
 # Domains
 
-## restController
-## controller
-## service
-## repository
-## model
-## utilities
-
 ## RestController
 
 In a Spring Boot application, the RestController acts as the presentation layer responsible for handling incoming HTTP requests. It receives requests from clients, processes them, and returns responses as RESTful web services. This component typically maps HTTP methods (GET, POST, PUT, DELETE) to specific methods and serves as a bridge between the client and the application's core logic.
