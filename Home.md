@@ -39,6 +39,9 @@ Utilities are helper classes or methods that provide reusable functionalities to
 | Version2 | database, JPA-H2      |   implement repository and JPA, install H2, create service and queries   |   JPA, H2    |   03/11/2023    |
 | Version3 | author, composition      |   domain author   |   composition    |  08/11/2023     |
 
+# endpoints
+
+to-do
 
 # Roles
 
