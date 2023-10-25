@@ -30,6 +30,18 @@ The Model represents the data structure of the application, defining the object'
 Utilities are helper classes or methods that provide reusable functionalities to various parts of the application. In Spring Boot, utilities can encompass a wide range of tasks, such as data validation, date/time formatting, encryption, or custom data transformations. They help streamline code, improve code reusability, and enhance the overall maintainability of the application.
 
 
+# Model
+
+## book
+
+```
+    private String id; 
+    private String title; 
+    private int pages; 
+    private String language; 
+    private String author; 
+```
+
 # Iterations
 
 | Version  | What  | How  | Much  | When  |
