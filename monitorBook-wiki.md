@@ -55,8 +55,8 @@ Utilities are helper classes or methods that provide reusable functionalities to
 
 | Version  | What  | How  | Much  | When  |  Images  |
 |--------- |-------|------|-------|-------|-------|
-| Version0 | sandbox  | Just a project to play with the new tools and **really** understand the project's goal | Spring Boot, TH, API rest, postman, wiki, github, idea |   <s>27/10/2023</s> 25/10/2023    | [Project structure](https://raw.githubusercontent.com/AlbertProfe/monitorBook/master/images/projectStructure.png)   |
-| Version1 | book/activity   |  implement book and activity domains   |  TH and API rest     |   <s>31/11/2023</s> 30/10/2023    |
+| Version0 | sandbox  | Just a project to play with the new tools and **really** understand the project's goal | Spring Boot, TH, API rest, postman, wiki, github, idea |   <s>27/10/2023</s> 25/10/2023    |   |
+| Version1 | book/activity   |  implement book and activity domains   |  TH and API rest     |   <s>31/11/2023</s> 30/10/2023    | [Project structure](https://raw.githubusercontent.com/AlbertProfe/monitorBook/master/images/projectStructure.png)  |
 | Version2 | database, JPA-H2      |   implement repository and JPA, install H2, create service and queries   |   JPA, H2    |   03/11/2023    |
 | Version3 | author, composition      |   domain author   |   composition    |  08/11/2023     |
 
