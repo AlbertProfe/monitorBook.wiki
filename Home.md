@@ -15,15 +15,7 @@ To monitor user activity, the project will include an activity tracking system t
 
 # Model
 
-## book
 
-```
-    private String id; 
-    private String title; 
-    private int pages; 
-    private String language; 
-    private String author; 
-```
 
 # Iterations
 
