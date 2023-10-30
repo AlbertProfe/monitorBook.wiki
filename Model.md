@@ -23,3 +23,5 @@
     private String domain;
     private String version;
 ```
+
+[activityLog java class](https://github.com/AlbertProfe/monitorBook/blob/master/demoJavaBoot1/src/main/java/com/example/demo/model/ActivityLog.java)
