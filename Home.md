@@ -15,7 +15,7 @@ To monitor user activity, the project will include an activity tracking system t
 
 # Model
 
-
+[Model](https://github.com/AlbertProfe/monitorBook/wiki/Model)
 
 # Iterations
 
