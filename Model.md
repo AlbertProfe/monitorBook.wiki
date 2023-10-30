@@ -12,7 +12,8 @@
 
 ## activityLog
 
- private String id;
+```
+    private String id;
     private String ip;
     private String operationMethod;
     private String user;
@@ -20,5 +21,5 @@
     private String status;
     private String endpoint;
     private String domain;
-
     private String version;
+```
