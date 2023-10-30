@@ -37,7 +37,7 @@ To monitor user activity, the project will include an activity tracking system t
 
 # endpoints
 
-to-do
+[monitorBook api Rest documentation](https://documenter.getpostman.com/view/7473960/2s9YXb8559)
 
 # Roles
 
