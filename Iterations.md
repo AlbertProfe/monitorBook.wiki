@@ -5,5 +5,7 @@
 | Version0 | sandbox  | Just a project to play with the new tools and **really** understand the project's goal | Spring Boot, TH, API rest, postman, wiki, github, idea |   <s>27/10/2023</s> 25/10/2023    |   |
 | Version1 | book/activity   |  implement book and activity domains with List(Book, Activity)   |  TH and API rest     |   <s>31/11/2023</s> 26/10/2023    | [Project structure](https://raw.githubusercontent.com/AlbertProfe/monitorBook/master/images/projectStructure.png), [POM](https://github.com/AlbertProfe/monitorBook/blob/master/demoJavaBoot1/pom.xml)  |
 |  |  |  |CRUD: read, implement log   | 27/10/2023 |  [monitorBook v1.1 code](https://github.com/AlbertProfe/monitorBook/tree/e045eaca7d14149ecec8b0a1088a2f0804758fab/demoJavaBoot1)  |
+|  |  |  |CRUD: create, implement log & **Utilities** domian   | 30/10/2023 |  [monitorBook v1.2 code](https://github.com/AlbertProfe/monitorBook/tree/0c04d895fd69024c7f7eedc438db8c13f521c4cc/demoJavaBoot1)  |
+|  |  |  |CRUD: delete and update, implement log   | 31/10/2023 |  [monitorBook v1.3 code]()  |
 | Version2 | database, JPA-H2      |   implement repository and JPA, install H2, create service and queries   |   JPA, H2    |   03/11/2023    |
 | Version3 | author, composition      |   domain author   |   composition    |  08/11/2023     |
