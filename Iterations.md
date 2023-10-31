@@ -6,6 +6,6 @@
 | Version1 | book/activity   |  implement book and activity domains with List(Book, Activity)   |  TH and API rest     |   <s>31/11/2023</s> 26/10/2023    | [Project structure](https://raw.githubusercontent.com/AlbertProfe/monitorBook/master/images/projectStructure.png), [POM](https://github.com/AlbertProfe/monitorBook/blob/master/demoJavaBoot1/pom.xml)  |
 |  |  |  |CRUD: read, implement log   | 27/10/2023 |  [monitorBook v1.1 code](https://github.com/AlbertProfe/monitorBook/tree/e045eaca7d14149ecec8b0a1088a2f0804758fab/demoJavaBoot1)  |
 |  |  |  |CRUD: create, implement log & **Utilities** domain   | 30/10/2023 |  [monitorBook v1.2 code](https://github.com/AlbertProfe/monitorBook/tree/0c04d895fd69024c7f7eedc438db8c13f521c4cc/demoJavaBoot1)  |
-|  |  |  |CRUD: delete and update, implement log   | 31/10/2023 |  [monitorBook v1.3 code](https://github.com/AlbertProfe/monitorBook/tree/5b73905f73347877d879834e91a7062d25634f25/demoJavaBoot1)  |
+|  |  |  |CRUD: delete and update, implement log   | 31/10/2023 |  [monitorBook v1.3 code](https://github.com/AlbertProfe/monitorBook/tree/5b73905f73347877d879834e91a7062d25634f25/demoJavaBoot1) / [monitorBook v1.31 code](https://github.com/AlbertProfe/monitorBook/tree/6c76e963fb2db10bc7e882e4e58c52bb6d15a3f8/demoJavaBoot1) |
 | Version2 | database, JPA-H2      |   implement repository and JPA, install H2, create service and queries   |   JPA, H2    |   03/11/2023    |
 | Version3 | author, composition      |   domain author   |   composition    |  08/11/2023     |
