@@ -11,4 +11,4 @@
 |  |  |  |  JPA, H2 all CRUD  | 03/11/2023 |  [monitorBook v2.1 code](https://github.com/AlbertProfe/monitorBook/tree/209a70d9d868683505f4e12983f056b27f8d5689/demoJavaBoot2) |
 |  |  |  |  JPA, H2 all CRUD minor error checked UPDATE  | 03/11/2023 |  [monitorBook v2.11 code](https://github.com/AlbertProfe/monitorBook/tree/3c46ee723955516dfd4595282ea2349aab160373/demoJavaBoot2) |
 |  |  |  |  JPA, H2 all CRUD lombok book  | 03/11/2023 |  [monitorBook v2.12 code](https://github.com/AlbertProfe/monitorBook/tree/c439e5026abf96dfe5d8f146e32edb2c127369dc/demoJavaBoot2) |
-| Version3 | author, composition      |   domain author   |   composition    |  06/11/2023     | |
+| Version3 | author, composition      |   domain author   |   composition, author-book @oneToMany, @manyToOne   |  06/11/2023     | [monitorBook v3.0 code](https://github.com/AlbertProfe/monitorBook/tree/fa6e155fa84585a089e27ece907dfd21063c3d9b/demoJavaBoot3) |
