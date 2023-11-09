@@ -13,6 +13,9 @@
 |  |  |  |  JPA, H2 all CRUD lombok book  | 03/11/2023 |  [monitorBook v2.12 code](https://github.com/AlbertProfe/monitorBook/tree/c439e5026abf96dfe5d8f146e32edb2c127369dc/demoJavaBoot2) |
 | Version3 | author, composition      |   domain author   |   composition, author-book @oneToMany, @manyToOne (**without** @Controller and @Service )  |  06/11/2023     | [monitorBook v3.0 code -just created, build and structure-](https://github.com/AlbertProfe/monitorBook/tree/fa6e155fa84585a089e27ece907dfd21063c3d9b/demoJavaBoot3) |
 |  |  |  |  JPA, H2   | 07/11/2023 | [monitorBook 3.1 code -temptative-](https://github.com/AlbertProfe/monitorBook/tree/fa2fc02671351953fe4da4c275d8f31f2ecb5de1/demoJavaBoot3)  |
-|  |  |  |  JPA, H2 **author-book @oneToMany JPA**  | 08/11/2023 | [monitorBook 3.2](https://github.com/AlbertProfe/monitorBook/tree/4633c9a41b53ea7b0dac9d8f3c708042e86f20ce/demoJavaBoot3)   |
+|  |  |  |  JPA, H2 author-book @oneToMany JPA **unable to find AUTHOR** | 08/11/2023 | [monitorBook 3.2](https://github.com/AlbertProfe/monitorBook/tree/4633c9a41b53ea7b0dac9d8f3c708042e86f20ce/demoJavaBoot3)   |
+|  |  |  |  JPA, H2 author-book @oneToMany JPA, **authorService**  | 09/11/2023 | [monitorBook 3.3](https://github.com/AlbertProfe/monitorBook/tree/16cdf09cc07da185848f05621f8594010ec527f8/demoJavaBoot3)   |
+|  |  |  |  JPA, H2 **author-book @oneToMany JPA**  | 10/11/2023 | [monitorBook 3.4]()   |
+
 
 
