@@ -15,7 +15,5 @@
 |  |  |  |  JPA, H2   | 07/11/2023 | [monitorBook 3.1 code -temptative-](https://github.com/AlbertProfe/monitorBook/tree/fa2fc02671351953fe4da4c275d8f31f2ecb5de1/demoJavaBoot3)  |
 |  |  |  |  JPA, H2 author-book @oneToMany JPA **unable to find AUTHOR** | 08/11/2023 | [monitorBook 3.2](https://github.com/AlbertProfe/monitorBook/tree/4633c9a41b53ea7b0dac9d8f3c708042e86f20ce/demoJavaBoot3)   |
 |  |  |  |  JPA, H2 author-book @oneToMany JPA, **authorService**  | 09/11/2023 | [monitorBook 3.3](https://github.com/AlbertProfe/monitorBook/tree/16cdf09cc07da185848f05621f8594010ec527f8/demoJavaBoot3)   |
-|  |  |  |  JPA, H2 **author-book-comment** @oneToMany JPA  | 10/11/2023 | [monitorBook 3.4](https://github.com/AlbertProfe/monitorBook/tree/9d6aa037c58d7bc1bd34542748fbfff1c9889393/demoJavaBoot3)   |
-
-
+|  |  |  |  JPA, H2 **author-book-comment** @oneToMany JPA  | 10/11/2023 | [monitorBook 3.4](https://github.com/AlbertProfe/monitorBook/tree/9d6aa037c58d7bc1bd34542748fbfff1c9889393/demoJavaBoot3) / [@ManyToOne decommented](https://github.com/AlbertProfe/monitorBook/tree/68fcda6a30ede4d9bd358bde622a0c9c702d35fa/demoJavaBoot3)   |
 
